@@ -530,14 +530,6 @@ a { color: var(--accent); }
 .guide-card p + p { margin-top: 14px; }
 .guide-card strong { color: var(--text); }
 
-.guide-step {
-  position: absolute; top: clamp(24px, 4.2vw, 40px); right: clamp(24px, 4.2vw, 40px);
-  font-size: 13px; font-weight: 800; letter-spacing: 1px;
-  color: var(--accent); font-variant-numeric: tabular-nums;
-  padding: 4px 10px; border-radius: 999px;
-  border: 1px solid rgba(255, 204, 0, 0.35);
-  background: rgba(255, 204, 0, 0.08);
-}
 
 .guide-body .num { color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 800; }
 
