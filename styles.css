@@ -74,6 +74,7 @@ a { color: var(--accent); }
 }
 
 .brand svg { display: block; }
+.brand img { display: block; border-radius: 8px; }
 
 .nav-links { display: flex; align-items: center; gap: 28px; }
 
