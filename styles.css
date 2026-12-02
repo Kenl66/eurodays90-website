@@ -177,6 +177,7 @@ a { color: var(--accent); }
 }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.hero-actions .btn { padding: 12px 22px; font-size: 15px; }
 
 .trust-line {
   margin-top: 20px;
@@ -890,11 +891,8 @@ a { color: var(--accent); }
   .hero .btn-text .sp { display: none; }
 
   .hero .free-badge { margin-top: 12px; padding: 6px 12px; font-size: 12px; gap: 6px; }
-  .hero .free-badge .long { display: none; }
   .hero .trust-line { margin-top: 12px; font-size: 12.5px; gap: 4px 12px; }
 
   .hero .phones { margin-top: 22px; }
 }
-.free-badge .short { display: none; }
-@media (max-width: 767px) { .hero .free-badge .short { display: inline; } }
 .btn-text b { font-weight: inherit; }
