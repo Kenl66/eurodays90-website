@@ -493,7 +493,7 @@ a { color: var(--accent); }
 .free-badge svg { flex: none; }
 
 /* Only needed if you place it in the centered CTA card: */
-.cta-card .free-badge { margin-left: auto; margin-right: auto; }
+.cta-card .free-badge { margin-left: auto; margin-right: auto; color: #0A1B45; }
 
 /* ---------- guide pages ---------- */
 
