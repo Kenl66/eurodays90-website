@@ -533,6 +533,7 @@ a { color: var(--accent); }
 @media (min-width: 921px) {
   .guide-card h2.h2-center { text-align: center; padding-right: 0; }
 }
+.guide-card h2 .h2-sub { display: block; text-align: center; margin-right: -48px; }
 .guide-card p { color: var(--text-dim); font-size: 16.5px; }
 .guide-card p + p { margin-top: 14px; }
 .guide-card strong { color: var(--text); }
