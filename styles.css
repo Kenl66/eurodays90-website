@@ -507,7 +507,10 @@ a { color: var(--accent); }
   line-height: 1.12;
   letter-spacing: -0.5px;
   font-weight: 800;
+  text-align: center;
+  text-wrap: balance;
 }
+.guide-hero .eyebrow { display: flex; width: max-content; max-width: 100%; margin-left: auto; margin-right: auto; }
 .guide-hero .lede { color: var(--text-dim); font-size: 19px; max-width: 38em; }
 
 .guide-body { max-width: 860px; padding-bottom: 56px; display: grid; gap: 18px; }
@@ -526,6 +529,9 @@ a { color: var(--accent); }
   line-height: 1.2;
   margin-bottom: 14px;
   padding-right: 48px;
+}
+@media (min-width: 921px) {
+  .guide-card h2.h2-center { text-align: center; padding-right: 0; }
 }
 .guide-card p { color: var(--text-dim); font-size: 16.5px; }
 .guide-card p + p { margin-top: 14px; }
@@ -554,6 +560,8 @@ a { color: var(--accent); }
 .day-chip.aged-out { opacity: 0.45; }
 .day-chip.aged-out small { color: var(--text-dim); }
 .day-chip.aged-out strong { text-decoration: line-through; text-decoration-thickness: 2px; }
+.day-chip.outside { background: transparent; border: 1px dashed rgba(184, 199, 234, 0.5); opacity: 0.75; }
+.day-chip.outside small { color: var(--text-dim); }
 .day-example .day-total { margin-top: 14px; text-align: center; color: var(--text); font-weight: 600; }
 
 /* rolling-window schematic */
@@ -628,6 +636,16 @@ a { color: var(--accent); }
   .day-chip { padding-left: 2px; padding-right: 2px; }
   .window-track .seg { font-size: 10.5px; }
   .foot-links { flex-wrap: wrap; gap: 10px 18px; }
+}
+
+@media (max-width: 420px) {
+  .day-chip strong { font-size: 18px; letter-spacing: -0.4px; }
+}
+@media (max-width: 370px) {
+  .day-chip strong { font-size: 16px; }
+}
+@media (max-width: 340px) {
+  .day-chip strong { font-size: 14px; letter-spacing: -0.5px; }
 }
 
 @media (max-width: 920px) {
