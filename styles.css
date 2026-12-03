@@ -541,15 +541,15 @@ a { color: var(--accent); }
   border: 1px solid var(--stroke);
   border-radius: var(--radius-tile);
 }
-.day-chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.day-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .day-chip {
-  text-align: center; padding: 10px 6px 12px;
+  text-align: center; padding: 10px 6px 12px; min-width: 0;
   background: var(--card-solid);
   border: 1px solid rgba(255, 204, 0, 0.45);
   border-radius: 14px;
 }
 .day-chip small { display: block; font-size: 11px; color: var(--accent); font-weight: 700; min-height: 16px; }
-.day-chip strong { display: block; font-size: 28px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.day-chip strong { display: block; font-size: 28px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .day-chip span { font-size: 12px; color: var(--text-dim); }
 .day-chip.aged-out { opacity: 0.45; }
 .day-chip.aged-out small { color: var(--text-dim); }
@@ -622,9 +622,10 @@ a { color: var(--accent); }
 @media (max-width: 560px) {
   .guide-hero { padding-top: 40px; }
   .guide-hero .lede { font-size: 17px; }
-  .day-chips { gap: 6px; }
+  .day-chips { gap: 4px; }
   .day-chip small { font-size: 9.5px; }
-  .day-chip strong { font-size: 22px; }
+  .day-chip strong { font-size: 20px; }
+  .day-chip { padding-left: 2px; padding-right: 2px; }
   .window-track .seg { font-size: 10.5px; }
   .foot-links { flex-wrap: wrap; gap: 10px 18px; }
 }
