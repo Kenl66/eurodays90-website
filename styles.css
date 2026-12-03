@@ -551,6 +551,9 @@ a { color: var(--accent); }
 .day-chip small { display: block; font-size: 11px; color: var(--accent); font-weight: 700; min-height: 16px; }
 .day-chip strong { display: block; font-size: 28px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .day-chip span { font-size: 12px; color: var(--text-dim); }
+.day-chip.aged-out { opacity: 0.45; }
+.day-chip.aged-out small { color: var(--text-dim); }
+.day-chip.aged-out strong { text-decoration: line-through; text-decoration-thickness: 2px; }
 .day-example .day-total { margin-top: 14px; text-align: center; color: var(--text); font-weight: 600; }
 
 /* rolling-window schematic */
